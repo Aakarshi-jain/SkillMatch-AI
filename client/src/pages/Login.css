@@ -1,0 +1,250 @@
+.login-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #111522;
+    overflow-y: auto;
+    font-family: 'Inter', sans-serif;
+}
+
+.login-visual {
+    min-height: 100vh;
+    padding: 45px 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+    background:
+        linear-gradient(145deg, rgba(25,35,75,.85), rgba(35,48,105,.95)),
+        radial-gradient(circle at 20% 20%, #7776e8, #17244c);
+}
+
+.visual-brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.visual-logo {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background: #829bfa;
+    font-size: 25px;
+}
+
+.visual-content {
+    max-width: 510px;
+}
+
+.visual-tag,
+.form-eyebrow {
+    color: #9eafff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.visual-content h1 {
+    font-size: clamp(34px, 4vw, 54px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.visual-content p {
+    color: #c7cce0;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.visual-features {
+    display: grid;
+    gap: 17px;
+    margin-top: 35px;
+    color: #e0e5ff;
+    font-size: 14px;
+}
+
+.visual-bottom {
+    color: #aeb9e5;
+    font-size: 12px;
+}
+
+.login-form-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px 30px;
+    background: #111522;
+}
+
+.login-form-box {
+    width: 100%;
+    max-width: 420px;
+}
+
+.login-mobile-brand {
+    display: none;
+}
+
+.login-form-box h2 {
+    color: white;
+    font-size: 31px;
+    margin: 14px 0 10px;
+}
+
+.form-description {
+    color: #9299ac;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.login-form-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-form-box label {
+    color: #dce0ec;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 18px 0 9px;
+}
+
+.login-form-box input {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #343b4e;
+    border-radius: 9px;
+    outline: none;
+    background: #202638;
+    color: white;
+    font-size: 14px;
+}
+
+.login-form-box input:focus {
+    border-color: #829bfa;
+    box-shadow: 0 0 0 3px rgba(130, 155, 250, 0.12);
+}
+
+.login-form-box input::placeholder {
+    color: #858da2;
+}
+
+.login-form-box form button {
+    margin-top: 28px;
+    padding: 16px;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    background: linear-gradient(100deg, #829bfa, #647ee8);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-form-box form button:hover {
+    opacity: .9;
+    transform: translateY(-2px);
+}
+
+.login-form-box form button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.login-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 32px 0;
+    color: #747d93;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.login-divider::before,
+.login-divider::after {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: #343b4e;
+}
+
+.register-prompt {
+    text-align: center;
+    color: #9ba2b5;
+    font-size: 13px;
+}
+
+.register-prompt a {
+    color: #91a7ff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.register-prompt a:hover {
+    text-decoration: underline;
+}
+
+.login-security {
+    margin-top: 38px;
+    text-align: center;
+    color: #737d93;
+    font-size: 11px;
+}
+
+.error-message {
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #ef4444;
+    border-radius: 8px;
+    background: rgba(239, 68, 68, 0.12);
+    color: #fca5a5;
+    font-size: 13px;
+}
+
+@media (max-width: 750px) {
+    .login-screen {
+        grid-template-columns: 1fr;
+    }
+
+    .login-visual {
+        display: none;
+    }
+
+    .login-form-panel {
+        min-height: 100vh;
+        padding: 35px 24px;
+    }
+
+    .login-mobile-brand {
+        display: block;
+        color: white;
+        font-size: 23px;
+        font-weight: 800;
+        margin-bottom: 55px;
+    }
+
+    .login-mobile-brand span {
+        color: #91a7ff;
+    }
+}
+
+@media (max-width: 380px) {
+    .login-form-panel {
+        padding: 25px 18px;
+    }
+
+    .login-form-box h2 {
+        font-size: 26px;
+    }
+}

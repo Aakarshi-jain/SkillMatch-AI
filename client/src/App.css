@@ -1,0 +1,263 @@
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f6fc;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #17152f, #242044);
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 48px;
+}
+
+.brand-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #818cf8, #6366f1);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.brand h2 {
+  font-size: 20px;
+  letter-spacing: -0.5px;
+}
+
+.brand span {
+  display: block;
+  font-size: 9px;
+  color: #a5a2c5;
+  letter-spacing: 1.5px;
+  margin-top: 4px;
+}
+
+.menu-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #8582a8;
+  letter-spacing: 1.5px;
+  margin: 0 0 15px 10px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px;
+  border-radius: 11px;
+  color: #c2c0d9;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.25s ease;
+}
+
+.nav-link span {
+  font-size: 19px;
+  width: 23px;
+  text-align: center;
+}
+
+.nav-link:hover {
+  background: #343054;
+  color: white;
+}
+
+.nav-link.active {
+  background: linear-gradient(100deg, #6559e8, #8175f5);
+  color: white;
+  box-shadow: 0 6px 18px #6559e855;
+}
+
+.account-label {
+  margin-top: 38px;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.sidebar-help {
+  background: #302c50;
+  border: 1px solid #454064;
+  padding: 17px;
+  border-radius: 13px;
+  margin-bottom: 18px;
+}
+
+.help-icon {
+  color: #a99fff;
+  font-size: 23px;
+  margin-bottom: 9px;
+}
+
+.sidebar-help strong {
+  font-size: 13px;
+}
+
+.sidebar-help p {
+  color: #aaa7c6;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 7px;
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 13px;
+  border-radius: 10px;
+  color: #d2cfe5;
+  background: #302c50;
+  text-align: left;
+}
+
+.logout-btn:hover {
+  background: #443d6b;
+  color: white;
+}
+
+/* Main area */
+.main-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar {
+  height: 86px;
+  background: white;
+  border-bottom: 1px solid #ececf4;
+  padding: 0 38px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar-label {
+  color: #9292a8;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.topbar h3 {
+  color: #24213f;
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #77758c;
+  font-size: 12px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+.profile-avatar {
+  width: 38px;
+  height: 38px;
+  margin-left: 12px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e9e7ff;
+  color: #6559e8;
+  font-weight: 800;
+}
+
+.page-content {
+  padding: 32px 38px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 205px;
+    padding: 22px 13px;
+  }
+
+  .topbar {
+    padding: 0 20px;
+  }
+
+  .page-content {
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 550px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 18px;
+  }
+
+  .brand {
+    margin-bottom: 22px;
+  }
+
+  .menu-label {
+    margin-top: 12px;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .nav-link {
+    flex: 1;
+    justify-content: center;
+    padding: 11px 8px;
+    font-size: 12px;
+  }
+
+  .account-label,
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .topbar {
+    height: 70px;
+  }
+
+  .topbar-right {
+    font-size: 10px;
+  }
+
+  .page-content {
+    padding: 20px 14px;
+  }
+}
